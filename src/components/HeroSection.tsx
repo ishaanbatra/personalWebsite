@@ -2,7 +2,14 @@ import Button from './Button';
 import NowPlaying from './NowPlaying';
 import heroPhoto from '../assets/IMG_8691.jpg';
 
-const focusAreas = ['Rust', 'Differential Flatness Theory', 'The ISS\' governing framework', 'The LSAT', 'The effects of spacecraft reentry on cloud formations', 'Liebestraum No. 3 (Love Dream, Liszt)'];
+const focusAreas = [
+  'Pedagogical Research',
+  'Fixed Gear Bicycles',
+  'Stainless Steel Cooking',
+  'Opinion Writing',
+  'Rust',
+  'Liebestraum No. 3 (Love Dream, Liszt)',
+];
 
 const HeroSection = () => {
   return (
