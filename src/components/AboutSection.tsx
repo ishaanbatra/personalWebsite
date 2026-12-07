@@ -78,16 +78,11 @@ const AboutSection = () => {
             <article className="about-plate about-plate-bottom">
               <h3 className="about-plate-title">My Near Future!</h3>
               <p className="about-plate-body">
-                Next summer, I'll be developing and studying the efficacy of Hoot at Toronto Metropolitan
-                University with my dear friend{' '}
-                <a href="https://www.linkedin.com/in/alfonso-macarrein" target="_blank" rel="noreferrer">Alfonso Macarrein</a>,{' '}
-                <a href="https://business.purdue.edu/directory/bio.php?username=ying58" target="_blank" rel="noreferrer">Dr. Cecilia Ying</a>, and{' '}
-                <a href="https://www.torontomu.ca/information-technology-management/faculty-research/nancy-yang/" target="_blank" rel="noreferrer">Dr. Nancy Yang</a>. In the fall, we hope to
-                implement it at a large scale at Purdue. That same fall, I will be joining{' '}
-                <a href="https://www.eaps.purdue.edu/people/profile/djcziczo.html" target="_blank" rel="noreferrer">Dr. Daniel Cziczo's</a> Lab to study the
-                environmental impact of spacecraft reentry. Also,{' '}
-                <a href="https://www.linkedin.com/in/adam-darwish-209537294" target="_blank" rel="noreferrer">Adam Darwish</a> and I are beginning our
-                nonlinear Triple Furuta Pendulum project!
+                Next semester, I'll be piloting Hoot in courses at Purdue and MIT with my dear friend{' '}
+                <a href="https://www.linkedin.com/in/alfonso-macarrein" target="_blank" rel="noreferrer">Alfonso Macarrein</a>. After that,
+                I graduate and become a real adult! I will likely be in Brooklyn working full-time at forml while completing my
+                masters in AAE at Purdue. Sadly, I have run out of things to say for this section; this is probably part of becoming a
+                real adult. And a sign to not let shit become boring.
               </p>
             </article>
 
