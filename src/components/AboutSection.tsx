@@ -46,7 +46,7 @@ const AboutSection = () => {
                 <div className="about-contact-stack">
                   <p className="about-contact">
                     <span className="about-contact-label">Email</span>
-                    <span>ishaanbatra@gmail.com</span>
+                    <a className="about-email" href="mailto:ishaanbatra@gmail.com">ishaanbatra@gmail.com</a>
                   </p>
                   <p className="about-contact">
                     <span className="about-contact-label">Location</span>

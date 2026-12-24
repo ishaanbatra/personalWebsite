@@ -1,3 +1,4 @@
+import DitheredPhoto from './DitheredPhoto';
 import useNowPlaying from '../hooks/useNowPlaying';
 
 const NowPlaying = () => {
@@ -10,11 +11,10 @@ const NowPlaying = () => {
   return (
     <div className="now-playing-band" aria-live="polite">
       <span className="status-label">While listening to</span>
-      <img
+      <DitheredPhoto
         className="now-playing-album-art"
         src={nowPlaying.albumArt}
         alt={`Album art for ${nowPlaying.album} by ${nowPlaying.artist}`}
-        loading="lazy"
       />
       <div className="now-playing-details">
         <a

@@ -1,6 +1,8 @@
 import Button from './Button';
+import DitheredPhoto from './DitheredPhoto';
 import NowPlaying from './NowPlaying';
 import heroPhoto from '../assets/IMG_8691.jpg';
+import heroElysium from '../assets/hero-elysium.jpg';
 
 const focusAreas = [
   'Pedagogical Research',
@@ -52,7 +54,7 @@ const HeroSection = () => {
           </div>
         </div>
         <div className="hero-media">
-          <img src={heroPhoto} alt="Ishaan Batra" loading="lazy" />
+          <DitheredPhoto src={heroPhoto} hoverSrc={heroElysium} alt="Ishaan Batra" focusY={0.62} />
         </div>
         <div className="hero-status-band">
           <div className="focus-rotator">
